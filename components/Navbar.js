@@ -16,6 +16,9 @@ export default function Navbar() {
                 <Link href="/vision" className="text-slate-900 hover:text-pink-500 font-semibold">
                     AI Vision
                 </Link>
+                <Link href="/stock" className="ml-3 text-slate-900 hover:text-pink-500 font-semibold">
+                    Stock Monitor
+                </Link>
             </div>
         </nav>
     )
